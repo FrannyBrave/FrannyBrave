@@ -23,16 +23,6 @@
 | **AI support assistant** | [AI Student Support Assistant](https://github.com/FrannyBrave/ai-student-support-assistant-pm-case-study) | AI-assisted customer support for an online learning platform: human handoff design, cautious vs. confident AI trade-off, FERPA-aware privacy, resolution and satisfaction metrics |
 | **Energy / demand response** | [Grid Event Response App](https://github.com/FrannyBrave/grid-event-response-app-pm-case-study) | Demand response for a virtual power plant: protected-equipment requirements, manual vs. automatic control, seasonal pilot timing, participation and performance metrics |
 
-## 🔐 Cybersecurity
-
-| Area | Project | What it demonstrates |
-|---|---|---|
-| **SOC & Cloud Monitoring** | [Microsoft Sentinel SOC Investigation Lab](https://github.com/FrannyBrave/microsoft-sentinel-soc-investigation-lab) | Windows Server telemetry via Azure Arc and AMA, Log Analytics, KQL authentication investigations, and ingestion troubleshooting |
-| **Identity & Access Management** | [Microsoft Entra IAM Lifecycle Lab](https://github.com/FrannyBrave/microsoft-entra-iam-lifecycle-lab) | Joiner–Mover–Leaver workflows, group-based Azure RBAC, delegated administration, access verification and audit records |
-| **SIEM & Detection** | [Splunk SIEM & HIPAA Monitoring Case Study](https://github.com/FrannyBrave/splunk-siem-hipaa-monitoring-case-study) | Splunk architecture, SPL detection logic, monitoring and healthcare security-reporting case study |
-| **Application Security** | [OWASP Juice Shop Vulnerability Assessment](https://github.com/FrannyBrave/web-application-vulnerability-assessment-juice-shop) | Authorized application vulnerability assessment, validation, risk analysis and remediation reporting |
-| **Vulnerability & Risk** | [Law Firm Vulnerability Assessment Case Study](https://github.com/FrannyBrave/law-firm-vulnerability-assessment-case-study) | Client-style executive, technical penetration-test and vulnerability assessment reports |
-| **Security Governance** | [SOC 2 Readiness & Policy Suite](https://github.com/FrannyBrave/soc2-readiness-security-policy-suite) | Fictional SaaS readiness gap assessment, security policies, control mapping and remediation planning |
 
 ## 🛠️ Toolkit
 
