@@ -24,7 +24,7 @@ Each repo has a demo GIF, screenshots, and documented evaluation results and lim
 - **Hiring managers:** open to AI engineer and forward deployed engineer roles (remote)
 - **Agencies:** available for white-label AI builds; commercial licensing of these projects on request
 
-**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · DuckDB · React · TypeScript · FastAPI · Streamlit · Docker
+**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · Google Antigravity · Gemini · Grok Bot
 
 **Certifications:** CompTIA CySA+ · Security+ · PenTest+ · Network+ · A+ · Project+ · ITIL Foundation · Professional Scrum Master I (PSM I)
 
