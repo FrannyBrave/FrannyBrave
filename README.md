@@ -23,6 +23,7 @@ Each repo has a demo GIF, screenshots, and documented evaluation results and lim
 ## Work with me
 - **Hiring managers:** open to AI engineer and forward deployed engineer roles (remote)
 - **Agencies:** available for white-label AI builds; commercial licensing of these projects on request
+- **Contact:** [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
 **Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · Google Antigravity · Gemini · Grok Bot
 
