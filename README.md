@@ -4,6 +4,8 @@
 
 📍 McKinney, TX · Remote · Open to full-time roles and agency / white-label builds
 
+📫 [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
+
 ## Featured projects
 
 | Project | What it does | Proof | Demo |
