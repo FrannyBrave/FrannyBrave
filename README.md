@@ -1,6 +1,6 @@
 # Hi, I'm Francesca 👋
 
-**AI engineer and forward deployed engineer. I turn messy operational problems into production-ready AI workflows, with human review built in where it matters.**
+**AI engineer and forward deployed engineer. I build AI-powered platforms and tools that turn messy operational problems into production systems with human review where it matters.**
 
 📍 McKinney, TX · Remote · Open to full-time roles and agency / white-label builds
 
