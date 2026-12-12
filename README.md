@@ -25,7 +25,7 @@ Each repo has a demo GIF, screenshots, and documented evaluation results and lim
 - **Demo-safe:** synthetic data and recorded AI outputs in public demos ([GrowthPilot](https://github.com/FrannyBrave/growthpilot.ai))
 
 ## Work with me
-- **Hiring managers:** open to AI engineer and forward deployed engineer roles (remote)
+- **Hiring managers:** open to AI engineer, forward deployed engineer, and go-to-market engineer roles (remote)
 - **Agencies:** available for white-label AI builds; commercial licensing of these projects on request
 - **Contact:** [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
