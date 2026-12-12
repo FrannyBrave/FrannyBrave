@@ -1,23 +1,36 @@
 # Hi, I'm Francesca 👋
 
-**I turn messy operational and customer problems into clear, measurable tools and workflows, increasingly built with AI.**
+**AI engineer and forward deployed engineer. I turn messy operational problems into production-ready AI workflows, with human review built in where it matters.**
 
-📍 McKinney, TX · Open to new roles (Remote)
+📍 McKinney, TX · Remote · Open to full-time roles and agency / white-label builds
 
 ## Featured projects
 
-| Project | Focus | Demo |
-|---|---|---|
-| [ProcureAI](https://github.com/FrannyBrave/procurement-compliance-agent) | Enterprise AI agents, procurement compliance, MCP and human review | [Live demo](https://procureai-compliance-demo.streamlit.app/) |
-| [DistrictSignal AI](https://github.com/FrannyBrave/districtsignal-ai) | AI-powered account intelligence, buying signals, HubSpot integration and workflow automation | [Live demo](https://districtsignal-ai.streamlit.app/) |
-| [EduAssist AI](https://github.com/FrannyBrave/ai-student-support-assistant-pm-case-study) | AI product management, configurable evaluation rubrics and quality intelligence | [Live demo](https://eduassist-ai-demo.streamlit.app/) |
-| [GrowthPilot AI](https://github.com/FrannyBrave/product-ops-launch-feedback-loop) | Commercial analytics, BigQuery, demand generation and growth experimentation | [Live demo](https://growthpilot-ai-demo.onrender.com/) |
-| [Hospital Finance Invoice Data Extraction](https://github.com/FrannyBrave/invoice-data-extraction-pm-case-study) | Healthcare PM concept: MVP scope, acceptance criteria, process mapping, SQL Server integration and proposed HIPAA-supporting controls | [Case study](https://github.com/FrannyBrave/invoice-data-extraction-pm-case-study) |
+| Project | What it does | Proof | Demo |
+|---|---|---|---|
+| [DistrictSignal](https://github.com/FrannyBrave/districtsignal-ai) | Scores buying signals from public school-district documents; every HubSpot write waits on a rep | 140 tests · [v0.1.0](https://github.com/FrannyBrave/districtsignal-ai/releases/tag/v0.1.0) | [Live demo](https://districtsignal-ai.streamlit.app/) |
+| [ProcureAI](https://github.com/FrannyBrave/procure.ai) | Audits procurement spend for contract and policy exposure, with MCP and a human review queue | 124 tests · offline eval gate · [v0.9.0](https://github.com/FrannyBrave/procure.ai/releases/tag/v0.9.0) | [Live demo](https://procureai-compliance-demo.streamlit.app/) |
+| [EduAssist](https://github.com/FrannyBrave/eduassist.ai) | AI student support assistant with versioned rubrics, hybrid evaluation and human review | 131 tests · [v0.1.0](https://github.com/FrannyBrave/eduassist.ai/releases/tag/v0.1.0) | [Live demo](https://eduassist-ai-demo.streamlit.app/) |
+| [GrowthPilot](https://github.com/FrannyBrave/growthpilot.ai) | Commercial analytics and growth experimentation: pipeline, experiments, revenue-linked RICE | 61 tests | [Live demo](https://growthpilot-ai-demo.onrender.com/) |
 
-**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · DuckDB · React · TypeScript · FastAPI · Streamlit · Docker · Claude Code · Google Antigravity
+Each repo has a demo GIF, screenshots, and documented evaluation results and limitations.
 
-**Product & delivery:** Customer discovery · Roadmaps · Requirements · Experimentation · UAT · Workflow automation · Secure deployment
+## How I build
+- **Human-in-the-loop by default:** AI drafts, people approve anything that writes to a real system
+- **Evaluated, not vibes:** rubrics, offline eval gates and automated tests in CI
+- **Demo-safe:** synthetic data and recorded AI outputs in public demos
 
-**Education:** B.S. Cybersecurity & Information Assurance — WGU · Professional Scrum Master I · CompTIA certifications
+## Work with me
+- **Hiring managers:** open to AI engineer and forward deployed engineer roles (remote)
+- **Agencies:** available for white-label AI builds; commercial licensing of these projects on request
 
-*Portfolio applications use synthetic data and recorded AI outputs in public demo modes. Individual repositories document implementation, evaluation results and limitations.*
+**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · DuckDB · React · TypeScript · FastAPI · Streamlit · Docker
+
+**Certifications:** CompTIA CySA+ · Security+ · PenTest+ · Network+ · A+ · Project+ · ITIL Foundation · Professional Scrum Master I (PSM I)
+
+**Background:** B.S. Cybersecurity & Information Assurance (WGU) · product discovery, requirements and UAT
+
+<details><summary>More work</summary>
+
+- [Hospital Finance Invoice Data Extraction](https://github.com/FrannyBrave/invoice-data-extraction-pm-case-study): healthcare PM case study covering MVP scope, process mapping, SQL Server integration and HIPAA-supporting controls
+</details>
