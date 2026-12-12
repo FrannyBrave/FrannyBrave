@@ -1,6 +1,6 @@
 # Hi, I'm Francesca 👋
 
-**AI engineer and forward deployed engineer. I build AI-powered platforms and tools that turn messy operational problems into production systems with human review where it matters.**
+**I build AI-powered platforms and tools that turn messy operational problems into production systems with human review where it matters.**
 
 📍 McKinney, TX · Remote · Open to full-time roles and agency / white-label builds
 
@@ -27,7 +27,7 @@ Each repo has a demo GIF, screenshots, and documented evaluation results and lim
 - **Agencies:** available for white-label AI builds; commercial licensing of these projects on request
 - **Contact:** [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
-**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · Google Antigravity · Gemini · Grok Bot
+**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · Google Antigravity · Gemini · Grok Bot · Claude Code · Codex · Grok Build
 
 **Certifications:** CompTIA CySA+ · Security+ · PenTest+ · Network+ · A+ · Project+ · ITIL Foundation · Professional Scrum Master I (PSM I)
 
