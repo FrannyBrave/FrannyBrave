@@ -25,10 +25,10 @@ Each repo has a demo GIF, screenshots, and documented evaluation results and lim
 - **Demo-safe:** synthetic data and recorded AI outputs in public demos ([GrowthPilot](https://github.com/FrannyBrave/growthpilot.ai))
 
 ## Work with me
-- **Hiring managers:
+- **Hiring managers: Open to full-time roles 
 - **Contact:** [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
-**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · Google Antigravity · Gemini · Grok Bot · Claude Code · Codex · Grok Build
+**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · Google Antigravity · Grok · Claude Code · Codex · FastAPI
 
 **Certifications:** CompTIA CySA+ · Security+ · PenTest+ · Network+ · A+ · Project+ · ITIL Foundation · Professional Scrum Master I (PSM I)
 
