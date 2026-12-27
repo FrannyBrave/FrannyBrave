@@ -10,12 +10,13 @@
 
 | Project | What it does | Proof | Demo |
 |---|---|---|---|
+| [Wardline GTM Engineering](https://github.com/FrannyBrave/wardline-gtm-engineering) | Four GTM data pipelines: outbound hygiene, real-time signal routing, CRM/Stripe ARR reconciliation ($1.167M drift), and customer health scoring | 34 tests · 4 pipelines | [CLI & reports](https://github.com/FrannyBrave/wardline-gtm-engineering#readme) |
 | [DistrictSignal](https://github.com/FrannyBrave/districtsignal-ai) | Scores buying signals from public school-district documents; every HubSpot write waits on a rep | 140 tests · [v0.1.0](https://github.com/FrannyBrave/districtsignal-ai/releases/tag/v0.1.0) | [Live demo](https://districtsignal-ai.streamlit.app/) |
 | [ProcureAI](https://github.com/FrannyBrave/procure.ai) | Audits procurement spend for contract and policy exposure, with MCP and a human review queue | 124 tests · offline eval gate · [v0.9.0](https://github.com/FrannyBrave/procure.ai/releases/tag/v0.9.0) | [Live demo](https://procureai-compliance-demo.streamlit.app/) |
 | [EduAssist](https://github.com/FrannyBrave/eduassist.ai) | AI student support assistant with versioned rubrics, hybrid evaluation and human review | 131 tests · [v0.1.0](https://github.com/FrannyBrave/eduassist.ai/releases/tag/v0.1.0) | [Live demo](https://eduassist-ai-demo.streamlit.app/) |
 
 
-Each repo has a demo GIF, screenshots, and documented evaluation results and limitations.
+Each repo includes documented architecture, automated tests, and live demos or sample reports.
 
 ## How I build
 - **Human-in-the-loop by default:** AI drafts, people approve anything that writes to a real system ([DistrictSignal](https://github.com/FrannyBrave/districtsignal-ai))
@@ -25,10 +26,10 @@ Each repo has a demo GIF, screenshots, and documented evaluation results and lim
 - **Demo-safe:** synthetic data and recorded AI outputs in public demos ([GrowthPilot](https://github.com/FrannyBrave/growthpilot.ai))
 
 ## Work with me
-- **Hiring managers: Open to full-time roles 
+- **Hiring managers:** Open to full-time roles
 - **Contact:** [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
-**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · Google Antigravity · Grok · Claude Code · Codex · FastAPI
+**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · DuckDB · Google Antigravity · Grok · Claude Code · Codex · FastAPI
 
 **Certifications:** CompTIA CySA+ · Security+ · PenTest+ · Network+ · A+ · Project+ · ITIL Foundation · Professional Scrum Master I (PSM I)
 
