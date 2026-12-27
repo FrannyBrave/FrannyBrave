@@ -2,7 +2,7 @@
 
 **I build GTM data pipelines and AI-powered tools that turn messy operational problems into reliable systems with human review where it matters.**
 
-📍 McKinney, TX · Remote · Open to full-time roles 
+📍 McKinney, TX · U.S. Remote · Open to full-time roles
 
 📫 [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
