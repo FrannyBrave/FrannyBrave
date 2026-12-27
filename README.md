@@ -13,7 +13,7 @@
 | [DistrictSignal](https://github.com/FrannyBrave/districtsignal-ai) | Scores buying signals from public school-district documents; every HubSpot write waits on a rep | 140 tests · [v0.1.0](https://github.com/FrannyBrave/districtsignal-ai/releases/tag/v0.1.0) | [Live demo](https://districtsignal-ai.streamlit.app/) |
 | [ProcureAI](https://github.com/FrannyBrave/procure.ai) | Audits procurement spend for contract and policy exposure, with MCP and a human review queue | 124 tests · offline eval gate · [v0.9.0](https://github.com/FrannyBrave/procure.ai/releases/tag/v0.9.0) | [Live demo](https://procureai-compliance-demo.streamlit.app/) |
 | [EduAssist](https://github.com/FrannyBrave/eduassist.ai) | AI student support assistant with versioned rubrics, hybrid evaluation and human review | 131 tests · [v0.1.0](https://github.com/FrannyBrave/eduassist.ai/releases/tag/v0.1.0) | [Live demo](https://eduassist-ai-demo.streamlit.app/) |
-| [GrowthPilot](https://github.com/FrannyBrave/growthpilot.ai) | Commercial analytics and growth experimentation: pipeline, experiments, revenue-linked RICE | 61 tests | [Live demo](https://growthpilot-ai-demo.onrender.com/) |
+
 
 Each repo has a demo GIF, screenshots, and documented evaluation results and limitations.
 
