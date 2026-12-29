@@ -1,6 +1,6 @@
 # Hi, I'm Francesca 👋
 
-**I build GTM data pipelines and AI-powered tools that turn messy operational problems into reliable systems with human review where it matters.**
+**I build data pipelines and AI-powered tools that turn messy operational problems into reliable systems with human review where it matters.**
 
 📍 McKinney, TX · U.S. Remote · Open to full-time roles
 
