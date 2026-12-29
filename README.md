@@ -8,8 +8,7 @@
 
 ## Featured projects
 
-> **Flagship Build: [Wardline GTM](https://github.com/FrannyBrave/wardline-gtm-engineering)**
-> End-to-end GTM systems portfolio across 4 Python and DuckDB pipelines: outbound hygiene, real-time buying-signal routing, CRM/Stripe ARR reconciliation ($1.167M drift caught), and customer health scoring across 160 accounts (34 automated tests).
+
 
 | Project | What it does | Proof | Demo |
 |---|---|---|---|
