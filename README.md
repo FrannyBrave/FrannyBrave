@@ -12,7 +12,7 @@
 
 | Project | What it does | Proof | Demo |
 |---|---|---|---|
-| **[Wardline GTM](https://github.com/FrannyBrave/wardline-gtm-engineering)** | Four GTM data pipelines: outbound hygiene, real-time signal routing, CRM/Stripe ARR reconciliation ($1.167M drift), and customer health scoring | 34 tests · 4 pipelines | [CLI & reports](https://github.com/FrannyBrave/wardline-gtm-engineering#readme) |
+| **[Wardline GTM](https://github.com/FrannyBrave/wardline-gtm-engineering)** | Four GTM data pipelines: outbound hygiene, real-time signal routing, CRM/Stripe ARR reconciliation ($1.167M drift), and customer health scoring | 75 tests · quality gates in CI · 4 pipelines | [Live demo](https://wardline-gtm-portfolio.streamlit.app) |(https://github.com/FrannyBrave/wardline-gtm-engineering#readme) |
 | [DistrictSignal](https://github.com/FrannyBrave/districtsignal-ai) | Scores buying signals from public school-district documents; every HubSpot write waits on a rep | 140 tests · [v0.1.0](https://github.com/FrannyBrave/districtsignal-ai/releases/tag/v0.1.0) | [Live demo](https://districtsignal-ai.streamlit.app/) |
 | [ProcureAI](https://github.com/FrannyBrave/procure.ai) | Audits procurement spend for contract and policy exposure, with MCP and a human review queue | 124 tests · offline eval gate · [v0.9.0](https://github.com/FrannyBrave/procure.ai/releases/tag/v0.9.0) | [Live demo](https://procureai-compliance-demo.streamlit.app/) |
 | [EduAssist](https://github.com/FrannyBrave/eduassist.ai) | AI student support assistant with versioned rubrics, hybrid evaluation and human review | 131 tests · [v0.1.0](https://github.com/FrannyBrave/eduassist.ai/releases/tag/v0.1.0) | [Live demo](https://eduassist-ai-demo.streamlit.app/) |
