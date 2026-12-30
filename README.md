@@ -21,17 +21,18 @@
 Each repo includes documented architecture, automated tests, and live demos or sample reports.
 
 ## How I build
-- **Human-in-the-loop by default:** AI drafts, people approve anything that writes to a real system ([DistrictSignal](https://github.com/FrannyBrave/districtsignal-ai))
-- **Evaluated, not vibes:** versioned rubrics, offline eval gates and automated tests in CI ([ProcureAI](https://github.com/FrannyBrave/procure.ai), [EduAssist](https://github.com/FrannyBrave/eduassist.ai))
-- **Guardrails before shipping:** review queues and safety checks; nothing ships without human oversight ([ProcureAI](https://github.com/FrannyBrave/procure.ai))
-- **End-to-end delivery:** I own the work from discovery and requirements through build and testing ([Wardline GTM Engineering](https://github.com/FrannyBrave/wardline-gtm-engineering))
-- **Demo-safe:** synthetic data and recorded AI outputs in public demos ([GrowthPilot](https://github.com/FrannyBrave/growthpilot.ai))
+- **Human-in-the-loop by default:** AI drafts, people approve anything that writes to a real system
+- **Evaluated, not vibes:** versioned rubrics, offline eval gates and automated tests in CI
+- **Guardrails built in:** prompt injection checks, PII masking, and read-only tools
+- **Connected to real systems:** MCP servers, REST APIs, signed webhooks, and HubSpot and Salesforce sync
+- **Governed at scale:** manifests, eval gates and review owners for every agent ([GTM Agent Registry](https://frannybrave.github.io/gtm-agent-registry/catalog.html))
+- **Demo-safe:** synthetic data and recorded AI outputs in public demos
 
 ## Work with me
 - **Hiring managers:** Open to full-time roles
 - **Contact:** [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
-**Toolkit:** Python · Claude API · OpenAI API · MCP · LLM evaluation · SQL · BigQuery · DuckDB · Google Antigravity · Grok · Claude Code · Codex · FastAPI
+**Toolkit:** Python · SQL · FastAPI · Streamlit · DuckDB · BigQuery · Claude API · OpenAI API · MCP · LLM evaluation · HubSpot · Salesforce · n8n · Make · Zapier · Claude Code · Cursor
 
 **Certifications:** CompTIA CySA+ · Security+ · PenTest+ · Network+ · A+ · Project+ · ITIL Foundation · Professional Scrum Master I (PSM I)
 
