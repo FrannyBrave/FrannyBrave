@@ -1,8 +1,6 @@
 # Hi, I'm Francesca 👋
 
-**I connect HubSpot, Salesforce, and other business systems with Python and AI, and I keep a person in the loop before an AI changes anything.**
-
-At DATAVERSITY, I built the Salesforce integration that set up sponsor accounts after a deal closed and connected it to HubSpot, and an account research assistant with Make and OpenAI that cut research from 30 to 8 minutes per account. I also helped cut sponsor churn by 18%. Before that, at Recast Software, I ran technical discovery, demos, and pilots with 140+ enterprise customers.
+**I build AI and automation and I keep a person in the loop before an AI changes anything.**
 
 📍 McKinney, TX · U.S. Remote · Open to full-time roles
 
@@ -46,8 +44,6 @@ Each repo includes documented architecture, automated tests, and live demos or s
 - **Demo-safe:** synthetic data and recorded AI outputs in public demos
 
 ## Work with me
-- **Roles I'm targeting:** GTM Engineer, Solutions Engineer, AI Automation and Marketing Engineer (U.S. remote)
-- **What I bring:** 3+ years in solutions consulting and engineering at DATAVERSITY and Recast Software, building CRM integrations and AI workflows that sales and marketing teams used every week. Bilingual in English and French.
 - **Product work:** Product discovery, requirements, and user acceptance testing, plus technical discovery and structured pilots at Recast Software. Certified Professional Scrum Master I (PSM I) and CompTIA Project+.
 - **Contact:** [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
