@@ -1,6 +1,6 @@
 # Hi, I'm Francesca 👋
 
-**I build AI and automation tools and systems and I keep a person in the loop before an AI changes anything.**
+**I build AI powered tools and systems and I keep a person in the loop before an AI changes anything.**
 
 📍 McKinney, TX · U.S. Remote · Open to full-time roles
 
