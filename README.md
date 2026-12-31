@@ -1,19 +1,17 @@
 # Hi, I'm Francesca 👋
 
-**I build AI powered tools and systems and I keep a person in the loop before an AI changes anything.**
+**I build AI-powered tools and systems and I keep a person in the loop before an AI changes anything.**
 
 📍 McKinney, TX · U.S. Remote · Open to full-time roles
 
 📫 [winniebrave9@gmail.com](mailto:winniebrave9@gmail.com)
 
-### What I build
-Start with [EduAssist](https://github.com/FrannyBrave/eduassist.ai/blob/main/docs/PRODUCT_CASE_STUDY_AND_LAUNCH.md), where I prioritized the first version with RICE and planned a pilot. Then read the [hospital invoice case study](https://github.com/FrannyBrave/invoice-data-extraction-pm-case-study), which covers research planning, MVP scope, and success metrics, or [ProcureAI](https://github.com/FrannyBrave/procure.ai), which includes business requirements and user acceptance testing.
 
 ## Featured projects
 
 | Project | What it does | Proof | Demo |
 |---|---|---|---|
-| **[Wardline GTM](https://github.com/FrannyBrave/wardline-gtm-engineering)** | Four GTM data pipelines on synthetic data: outbound cleanup, real-time signal routing, CRM/Stripe ARR reconciliation, and customer health scoring | 75 tests · quality gates in CI · 4 pipelines | [Live demo](https://wardline-gtm-portfolio.streamlit.app) |
+| **[Wardline GTM](https://github.com/FrannyBrave/wardline-gtm-engineering)** | Cleans and enriches lead lists, routes buying signals to the right rep, and reconciles CRM and billing data so revenue numbers match, built in Python, SQL, and DuckDB with a live sync to HubSpot and Salesforce sandboxes | 96 tests · CI · live HubSpot + Salesforce run | [Live demo](https://wardline-gtm-portfolio.streamlit.app) |
 | [RetentionSignal](https://github.com/FrannyBrave/retentionsignal-ai) | Post-sales health scoring with a 6-tool MCP server for CSMs, Claude call analysis, and HubSpot actions that wait on human approval | 21 tests · MCP over stdio + HTTP | [Repo](https://github.com/FrannyBrave/retentionsignal-ai#readme) |
 | [GTM Agent Registry](https://github.com/FrannyBrave/gtm-agent-registry) | Governance for GTM agents and skills: manifests, eval gates, and review owners checked in CI, with blocked unsafe CRM writes | 4 assets · 14/14 eval cases · CI-gated | [Catalog](https://frannybrave.github.io/gtm-agent-registry/catalog.html) |
 | [DistrictSignal](https://github.com/FrannyBrave/districtsignal-ai) | Scores buying signals from public school-district documents; every HubSpot write waits on a rep | 146 tests · [v0.1.0](https://github.com/FrannyBrave/districtsignal-ai/releases/tag/v0.1.0) | [Live demo](https://districtsignal-ai.streamlit.app/) |
