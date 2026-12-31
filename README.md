@@ -37,6 +37,7 @@ Each repo includes documented architecture, automated tests, and live demos or s
 
 ## How I build
 - **Human-in-the-loop by default:** AI drafts, people approve anything that writes to a real system
+- - **Built with users, not just for them:** listen first, ship early versions, and iterate on real feedback
 - **Evaluated, not vibes:** versioned rubrics, offline eval gates and automated tests in CI
 - **Guardrails built in:** prompt injection checks, PII masking, and read-only tools
 - **Connected to real systems:** MCP servers, REST APIs, signed webhooks, and HubSpot and Salesforce sync
